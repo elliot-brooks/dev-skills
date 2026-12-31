@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draft PR"
+  short_description: "Draft a PR in my style using the repository template"
+  default_prompt: "Use $draft-pr to draft a title and description for the current branch in my style."
